@@ -235,8 +235,7 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<h3 align="center">📄 <a href="https://arxiv.org/abs/2611.37953v1" target="_blank">Local Matters: Calibration Requirements in Online Conformal Forecasting</a></h3>
-<p align="center"><b>👥 Authors:</b> Manush Sanchela, Pritam Anand</p>
+<p align="center">📄 <i>Could not fetch today's paper — will retry tomorrow.</i></p>
 <!--END_ARXIV-->
 </div>
 
