@@ -235,7 +235,8 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<p align="center">📄 <i>Could not fetch today's paper — will retry tomorrow.</i></p>
+<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.04361v1" target="_blank">EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying</a></h3>
+<p align="center"><b>👥 Authors:</b> Qixin Xiao, Zhengjie Xu et al.</p>
 <!--END_ARXIV-->
 </div>
 
