@@ -235,8 +235,8 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.06319v1" target="_blank">Learning to Learn Experiential Knowledge</a></h3>
-<p align="center"><b>👥 Authors:</b> Tong Chen, Teng Xiao et al.</p>
+<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.07984v1" target="_blank">Predicting Final Model Behavior with Function Coordinates is Feasible</a></h3>
+<p align="center"><b>👥 Authors:</b> George Stoica, Yashas Samaga et al.</p>
 <!--END_ARXIV-->
 </div>
 
