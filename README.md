@@ -235,8 +235,8 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.07984v1" target="_blank">Predicting Final Model Behavior with Function Coordinates is Feasible</a></h3>
-<p align="center"><b>👥 Authors:</b> George Stoica, Yashas Samaga et al.</p>
+<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.11716v1" target="_blank">EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders</a></h3>
+<p align="center"><b>👥 Authors:</b> Ananta R. Bhattarai, Helge Rhodin et al.</p>
 <!--END_ARXIV-->
 </div>
 
