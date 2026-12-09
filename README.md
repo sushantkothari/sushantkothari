@@ -235,8 +235,8 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.11716v1" target="_blank">EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders</a></h3>
-<p align="center"><b>👥 Authors:</b> Ananta R. Bhattarai, Helge Rhodin et al.</p>
+<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.13673v1" target="_blank">Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue</a></h3>
+<p align="center"><b>👥 Authors:</b> Laurentiu-Georgian Vasilescu, Ritvik Gupta et al.</p>
 <!--END_ARXIV-->
 </div>
 
