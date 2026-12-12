@@ -235,8 +235,8 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.15491v1" target="_blank">Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers</a></h3>
-<p align="center"><b>👥 Authors:</b> Yunjae Won, Hyeonbin Hwang et al.</p>
+<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.17344v1" target="_blank">SoPhy: Physically Plausible Video Generation via Self-Distillation</a></h3>
+<p align="center"><b>👥 Authors:</b> Md Haider Zama, David Romero et al.</p>
 <!--END_ARXIV-->
 </div>
 
