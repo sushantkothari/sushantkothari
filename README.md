@@ -235,8 +235,8 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.20963v1" target="_blank">Dust: Small Open Models That Write 3D Assets as Code</a></h3>
-<p align="center"><b>👥 Authors:</b> Thibault Neveu, Andrea Loy et al.</p>
+<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.24241v1" target="_blank">The Complexity of ReLU Network Surjectivity</a></h3>
+<p align="center"><b>👥 Authors:</b> Dimitrios Myrisiotis</p>
 <!--END_ARXIV-->
 </div>
 
