@@ -235,8 +235,8 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.25139v1" target="_blank">BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget</a></h3>
-<p align="center"><b>👥 Authors:</b> Walter Simoncini, Dheeraj Varghese et al.</p>
+<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.27220v1" target="_blank">DeFormer: Latent-Based Music Source Separation Beyond Four Stems</a></h3>
+<p align="center"><b>👥 Authors:</b> Or Tal, Yossi Adi</p>
 <!--END_ARXIV-->
 </div>
 
