@@ -235,8 +235,8 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.27220v1" target="_blank">DeFormer: Latent-Based Music Source Separation Beyond Four Stems</a></h3>
-<p align="center"><b>👥 Authors:</b> Or Tal, Yossi Adi</p>
+<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.29447v1" target="_blank">Self-Sparsifying Representations in Joint-Embedding Predictive Architectures</a></h3>
+<p align="center"><b>👥 Authors:</b> Shravan Venkatraman, Abdelrahman Shaker et al.</p>
 <!--END_ARXIV-->
 </div>
 
