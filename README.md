@@ -235,8 +235,7 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.29447v1" target="_blank">Self-Sparsifying Representations in Joint-Embedding Predictive Architectures</a></h3>
-<p align="center"><b>👥 Authors:</b> Shravan Venkatraman, Abdelrahman Shaker et al.</p>
+<p align="center">📄 <i>Could not fetch today's paper — will retry tomorrow.</i></p>
 <!--END_ARXIV-->
 </div>
 
