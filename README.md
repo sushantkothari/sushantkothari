@@ -235,7 +235,8 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<p align="center">📄 <i>Could not fetch today's paper — will retry tomorrow.</i></p>
+<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.31361v1" target="_blank">CaRP: Confidence and Reliability in Parsing</a></h3>
+<p align="center"><b>👥 Authors:</b> Morgan Fung, Mohammed Wazir Adain et al.</p>
 <!--END_ARXIV-->
 </div>
 
