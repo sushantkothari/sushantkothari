@@ -235,8 +235,8 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.31361v1" target="_blank">CaRP: Confidence and Reliability in Parsing</a></h3>
-<p align="center"><b>👥 Authors:</b> Morgan Fung, Mohammed Wazir Adain et al.</p>
+<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.35528v1" target="_blank">Atlas: Persistent Spatial Memory for Map-Grounded World Generation</a></h3>
+<p align="center"><b>👥 Authors:</b> Alexander Pondaven, Jenny Seidenschwarz et al.</p>
 <!--END_ARXIV-->
 </div>
 
