@@ -235,8 +235,8 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.37744v1" target="_blank">Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE</a></h3>
-<p align="center"><b>👥 Authors:</b> Chongjun Tu, Wei Cheng et al.</p>
+<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.39747v1" target="_blank">Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact</a></h3>
+<p align="center"><b>👥 Authors:</b> Kamrul Hasan</p>
 <!--END_ARXIV-->
 </div>
 
