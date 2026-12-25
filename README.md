@@ -235,8 +235,8 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.39747v1" target="_blank">Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact</a></h3>
-<p align="center"><b>👥 Authors:</b> Kamrul Hasan</p>
+<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.41432v1" target="_blank">Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</a></h3>
+<p align="center"><b>👥 Authors:</b> Abdelrahman Elsayed, Ahmed Heakl et al.</p>
 <!--END_ARXIV-->
 </div>
 
