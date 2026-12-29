@@ -235,8 +235,8 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.41432v1" target="_blank">Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</a></h3>
-<p align="center"><b>👥 Authors:</b> Abdelrahman Elsayed, Ahmed Heakl et al.</p>
+<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.45387v1" target="_blank">Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation</a></h3>
+<p align="center"><b>👥 Authors:</b> Yu-Yang Sheng, Chang-Hsun Wu et al.</p>
 <!--END_ARXIV-->
 </div>
 
