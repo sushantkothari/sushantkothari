@@ -235,8 +235,8 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.45387v1" target="_blank">Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation</a></h3>
-<p align="center"><b>👥 Authors:</b> Yu-Yang Sheng, Chang-Hsun Wu et al.</p>
+<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.47187v1" target="_blank">Bridging Perceptual and Analytic Dynamics via Function Alignment</a></h3>
+<p align="center"><b>👥 Authors:</b> Yuxuan Wu, Gus Xia</p>
 <!--END_ARXIV-->
 </div>
 
