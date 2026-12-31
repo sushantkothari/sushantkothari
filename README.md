@@ -235,8 +235,8 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.47187v1" target="_blank">Bridging Perceptual and Analytic Dynamics via Function Alignment</a></h3>
-<p align="center"><b>👥 Authors:</b> Yuxuan Wu, Gus Xia</p>
+<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.49156v1" target="_blank">In-context calibration enables universal motor decoding across individuals, tasks and species</a></h3>
+<p align="center"><b>👥 Authors:</b> Mu Nan, Changmin Chen et al.</p>
 <!--END_ARXIV-->
 </div>
 
