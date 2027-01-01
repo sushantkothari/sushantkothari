@@ -235,8 +235,8 @@
 
 <div align="center">
 <!--START_ARXIV-->
-<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.49156v1" target="_blank">In-context calibration enables universal motor decoding across individuals, tasks and species</a></h3>
-<p align="center"><b>👥 Authors:</b> Mu Nan, Changmin Chen et al.</p>
+<h3 align="center">📄 <a href="https://arxiv.org/abs/2612.51164v1" target="_blank">High-dimensional Bayesian Inversion with Black-box Simulators</a></h3>
+<p align="center"><b>👥 Authors:</b> Dhruv V. Patel, Jonghyun Lee et al.</p>
 <!--END_ARXIV-->
 </div>
 
